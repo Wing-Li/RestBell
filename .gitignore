@@ -1,0 +1,9 @@
+node_modules
+dist
+release
+.DS_Store
+npm-debug.log*
+assets/icon-cropped.png
+assets/icon-final.png
+assets/icon-masked.png
+.idea
